@@ -18,13 +18,15 @@ app = FastAPI(
 # Allow React frontend to communicate with FastAPI
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://hire-sense-ai-phi.vercel.app"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
-    
 )
-app.include_router(user_router)
+
 app.include_router(user_router)
 app.include_router(job_router)
 app.include_router(resume_router)
