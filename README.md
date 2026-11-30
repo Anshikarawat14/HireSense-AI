@@ -100,7 +100,7 @@ HireSense-AI/
 │   ├── README.md
 │   └── vite.config.js
 └── .gitignore
-
+```
 ## 💻 Run Locally
 
 ### 1. Clone the Repository
