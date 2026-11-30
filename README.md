@@ -48,23 +48,58 @@ It combines skill-based resume matching with AI-powered feedback to help candida
 
 ```text
 HireSense-AI/
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── ...
-│
 ├── backend/
 │   ├── app/
+│   │   ├── models/
+│   │   │   ├── __init__.py
+│   │   │   ├── analysis.py
+│   │   │   ├── job.py
+│   │   │   ├── resume.py
+│   │   │   └── user.py
 │   │   ├── routes/
+│   │   │   ├── job.py
+│   │   │   ├── resume.py
+│   │   │   └── user.py
+│   │   ├── schemas/
+│   │   │   ├── __init__.py
+│   │   │   ├── analysis.py
+│   │   │   ├── job.py
+│   │   │   ├── resume.py
+│   │   │   └── user.py
 │   │   ├── services/
-│   │   └── ...
-│   ├── requirements.txt
-│   └── ...
-│
-└── README.md
-```
+│   │   │   ├── ai_analyzer.py
+│   │   │   ├── job_matcher.py
+│   │   │   ├── report_generator.py
+│   │   │   └── resume_parser.py
+│   │   ├── __init__.py
+│   │   ├── database.py
+│   │   └── main.py
+│   ├── migrations/
+│   │   ├── env.py
+│   │   ├── README
+│   │   └── script.py.mako
+│   ├── .env
+│   ├── alembic.ini
+│   └── requirements.txt
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   │   └── BackendStatus.jsx
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── .gitignore
+│   ├── eslint.config.js
+│   ├── index.html
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── README.md
+│   └── vite.config.js
+└── .gitignore
 
 ## 💻 Run Locally
 
